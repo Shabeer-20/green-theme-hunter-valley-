@@ -1589,3 +1589,1074 @@ img {
         line-height: 2.1;
     }
 }
+
+/*-----------------------
+Save The Date
+-----------------------*/
+
+.save-date-section {
+
+    background: #F3E8D7;
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 70px 20px 80px;
+
+    box-shadow:
+        inset 0 0 45px rgba(0, 0, 0, .25);
+
+}
+
+/* decorative green borders */
+
+.save-date-section::before,
+.save-date-section::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    width: 16px;
+
+    height: 100%;
+
+    background: #3E6C2A;
+
+}
+
+.save-date-section::before {
+
+    left: 18px;
+
+}
+
+.save-date-section::after {
+
+    right: 18px;
+
+}
+
+.save-date-section .container {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+}
+
+/* Heading */
+
+.save-date-section h2 {
+
+    font-family: "Clicker Script", cursive;
+
+    font-size: 40px;
+
+    letter-spacing: .03em;
+
+    color: #4E7A3C;
+
+    text-align: center;
+
+    margin-bottom: 55px;
+
+    font-weight: 400;
+
+}
+
+/* Calendar + Date */
+
+.date-wrapper {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 55px;
+
+}
+
+.calendar-image img {
+
+    width: 310px;
+
+    display: block;
+
+}
+
+.date {
+
+    display: flex;
+
+    flex-direction: column;
+
+    line-height: 1;
+
+}
+
+.date span {
+
+    font-family: "Noto Serif Tamil Slanted", serif;
+
+    font-size: 64px;
+
+    font-weight: 700;
+
+    color: #736C66;
+
+    margin: 8px 0;
+
+}
+
+/* Button */
+
+.calendar-btn {
+
+    width: 330px;
+
+    height: 76px;
+
+    margin: 60px auto 45px;
+
+    background: #3E6C2A;
+
+    color: #fff;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-decoration: none;
+
+    border-radius: 16px;
+
+    font-family: "Mali", cursive;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    letter-spacing: .03em;
+
+    transition: .3s;
+
+    border: 2px solid #2D501E;
+
+}
+
+.calendar-btn:hover {
+
+    background: #2D501E;
+
+}
+
+/* Calendar options */
+
+.calendar-options {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 22px;
+
+}
+
+.calendar-options a {
+
+    width: 132px;
+
+    height: 108px;
+
+    border: 1px solid #5E8B49;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #222;
+
+    transition: .3s;
+
+}
+
+.calendar-options a:hover {
+
+    background: #f7f7f7;
+
+}
+
+.calendar-options img {
+
+    width: 34px;
+
+    margin-bottom: 10px;
+
+}
+
+.calendar-options span {
+
+    font-family: "Mali", cursive;
+
+    font-size: 20px;
+
+    font-weight: 500;
+
+}
+
+/* Bottom bouquet */
+
+.bottom-bouquet {
+
+    margin-top: 65px;
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+.bottom-bouquet img {
+
+    width: 140px;
+
+}
+
+/*====================
+Tablet
+====================*/
+
+@media(max-width:991px) {
+
+    .save-date-section {
+
+        padding: 60px 25px;
+
+    }
+
+    .date-wrapper {
+
+        gap: 35px;
+
+    }
+
+    .calendar-image img {
+
+        width: 240px;
+
+    }
+
+    .date span {
+        color: black;
+        opacity: 50%;
+        font-size: 54px;
+
+    }
+
+    .calendar-btn {
+
+        width: 300px;
+
+    }
+
+    .calendar-options {
+
+        gap: 15px;
+
+    }
+
+    .calendar-options a {
+
+        width: 115px;
+
+        height: 100px;
+
+    }
+
+}
+
+/*====================
+Mobile
+====================*/
+
+@media(max-width:767px) {
+
+    .save-date-section {
+
+        padding: 55px 18px 65px;
+
+    }
+
+    .save-date-section::before {
+
+        width: 12px;
+
+        left: 10px;
+
+    }
+
+    .save-date-section::after {
+
+        width: 12px;
+
+        right: 10px;
+
+    }
+
+    .save-date-section h2 {
+
+        font-size: 40px;
+
+        margin-bottom: 35px;
+
+    }
+
+    .date-wrapper {
+
+        gap: 20px;
+
+        align-items: center;
+
+    }
+
+    .calendar-image img {
+
+        width: 170px;
+
+    }
+
+    .date span {
+color: black;
+    opacity: 50%;
+        font-size: 64px;
+
+    }
+
+    .calendar-btn {
+
+        width: 100%;
+
+        max-width: 300px;
+
+        height: 64px;
+
+        font-size: 22px;
+
+        margin: 40px auto;
+
+    }
+
+    .calendar-options {
+
+        justify-content: center;
+
+        gap: 10px;
+
+    }
+
+    .calendar-options a {
+
+        width: 92px;
+
+        height: 90px;
+
+    }
+
+    .calendar-options img {
+
+        width: 24px;
+
+    }
+
+    .calendar-options span {
+
+        font-size: 15px;
+
+    }
+
+    .bottom-bouquet {
+
+        margin-top: 45px;
+
+    }
+
+    .bottom-bouquet img {
+
+        width: 90px;
+
+    }
+
+}
+
+/*==============================
+   DRESS CODE SECTION
+===============================*/
+
+.dress-code-section {
+    background: #F4E8D7;
+    padding: 40px 15px;
+}
+
+.dress-card {
+    position: relative;
+    max-width: 390px;
+    width: 100%;
+    margin: 0 auto;
+    background: #324F24;
+    border-radius: 0 0 18px 18px;
+    overflow: hidden;
+    min-height: 950px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, .25);
+}
+
+/* Floral Texture */
+
+.dress-texture {
+    position: absolute;
+    inset: 0;
+    background: url("images/card-bg-card-color.png") center center/cover no-repeat;
+    opacity: .12;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.dress-content {
+    position: relative;
+    z-index: 2;
+    padding: 55px 22px 60px;
+}
+
+/* Heading */
+
+.heading-line {
+    display: block;
+    margin: auto;
+}
+
+.heading-line.top {
+    width: 110px;
+    margin-bottom: 8px;
+}
+
+.heading-line.bottom {
+    width: 110px;
+    margin: 8px auto 25px;
+}
+
+.dress-content h2 {
+    margin: 0;
+    text-align: center;
+    color: #E9D2AA;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .03em;
+    font-family: "Cormorant Garamond", serif;
+}
+
+/* Paragraph */
+
+.dress-text {
+    color: #F3E1AB;
+    font-family: "Kaushan Script", cursive;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 45px;
+}
+
+/* Items */
+
+.dress-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 45px;
+}
+
+.dress-item img {
+    width: 92px;
+    height: auto;
+    display: block;
+    border-radius: 24px;
+}
+
+.dress-item.right {
+    flex-direction: row;
+}
+
+.dress-label {
+    width: 105px;
+    height: 46px;
+    background: #3E6C2A;
+    border: 1px solid #000;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.day {
+    color: #fff;
+    font-family: "Mali", cursive;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .07em;
+}
+
+.type {
+    color: #fff;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 11px;
+    letter-spacing: .03em;
+}
+
+/*==============================
+        TABLET
+===============================*/
+
+@media (min-width:768px) {
+
+    .dress-card {
+        max-width: 700px;
+        min-height: auto;
+    }
+
+    .dress-content {
+        padding: 80px 60px;
+    }
+
+    .heading-line.top,
+    .heading-line.bottom {
+        width: 150px;
+    }
+
+    .dress-content h2 {
+        font-size: 32px;
+    }
+
+    .dress-text {
+        text-align: center;
+        font-size: 18px;
+        max-width: 560px;
+        margin: 0 auto 70px;
+    }
+
+    .dress-item {
+        margin-bottom: 60px;
+    }
+
+    .dress-item img {
+        width: 130px;
+    }
+
+    .dress-label {
+        width: 180px;
+        height: 65px;
+    }
+
+    .day {
+        font-size: 15px;
+    }
+
+    .type {
+        font-size: 18px;
+    }
+
+}
+
+/*==============================
+        DESKTOP
+===============================*/
+
+@media (min-width:1200px) {
+
+    .dress-card {
+        max-width: 900px;
+    }
+
+    .dress-content {
+        padding: 100px;
+    }
+
+    .dress-text {
+        max-width: 650px;
+    }
+
+    .dress-item {
+        margin-bottom: 70px;
+    }
+
+    .dress-item img {
+        width: 155px;
+    }
+
+    .dress-label {
+        width: 220px;
+        height: 75px;
+    }
+
+    .day {
+        font-size: 18px;
+    }
+
+    .type {
+        font-size: 22px;
+    }
+
+}
+
+/*=========================================
+GOOGLE FONT
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Clicker+Script&family=Mali:wght@600&display=swap');
+
+/*=========================================
+SECTION
+=========================================*/
+
+.celebration-section {
+    width: 100%;
+    background: #F5EAD7;
+    padding: 70px 20px;
+    overflow: hidden;
+}
+
+.celebration-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/*=========================================
+TITLE
+=========================================*/
+
+.celebration-title {
+    font-family: "Clicker Script", cursive;
+    font-size: 40px;
+    font-weight: 400;
+    letter-spacing: .03em;
+    line-height: 1.2;
+    color: #3E6C2A;
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+/*=========================================
+MAP AREA
+=========================================*/
+
+.celebration-map {
+    position: relative;
+    width: 100%;
+    height: 520px;
+}
+
+/*=========================================
+DOTTED LINE
+=========================================*/
+
+.route-line {
+    position: absolute;
+    width: 95%;
+    max-width: 420px;
+    left: 30%;
+    bottom: 30%;
+    transform: translateX(-50%);
+    z-index: 1;
+    pointer-events: none;
+}
+
+/*=========================================
+IMAGES
+=========================================*/
+
+.venue-img {
+    position: absolute;
+    width: 44%;
+    max-width: 240px;
+    border-radius: 18px;
+    filter: drop-shadow(0 12px 16px rgba(0, 0, 0, .35));
+    z-index: 5;
+}
+
+/* LEFT IMAGE */
+/* No rotation because PNG already has the angle */
+
+.venue-left {
+    left: 0;
+    top: 70px;
+    transform: none;
+}
+
+/* RIGHT IMAGE */
+
+.venue-right {
+    right: 0;
+    top: 65px;
+    transform: rotate(9deg);
+}
+
+/*=========================================
+LOCATION
+=========================================*/
+
+.location-point {
+    position: absolute;
+    right: 12%;
+    bottom: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 6;
+}
+
+.location-point img {
+    width: 24px;
+    display: block;
+}
+
+.location-point p {
+    margin-top: 1px;
+    font-family: "Clicker Script", cursive;
+    font-size: 23px;
+    color: #3E6C2A;
+}
+
+/*=========================================
+BUTTON
+=========================================*/
+
+.view-map-btn {
+    width: 170px;
+    height: 56px;
+    margin: 45px auto 0;
+    background: #6B7A3E;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #fff;
+    font-family: "Mali", cursive;
+    font-size: 15px;
+    letter-spacing: .04em;
+    transition: .3s;
+}
+
+.view-map-btn img {
+    width: 18px;
+    display: block;
+}
+
+.view-map-btn:hover {
+    background: #596732;
+    transform: translateY(-2px);
+}
+
+/*=========================================
+TABLET
+=========================================*/
+
+@media (min-width:768px) {
+
+    .celebration-section {
+        padding: 90px 40px;
+    }
+
+    .celebration-map {
+        height: 620px;
+    }
+
+    .venue-img {
+        width: 34%;
+        max-width: 280px;
+    }
+
+    .venue-left {
+        left: 8%;
+        top: 70px;
+    }
+
+    .venue-right {
+        right: 8%;
+        top: 70px;
+        transform: rotate(9deg);
+    }
+
+    .route-line {
+max-width: 680px;
+    bottom: 120px;
+    }
+
+    .location-point {
+        right: 20%;
+            bottom: 80px;
+    }
+
+    .location-point img {
+        width: 38px;
+    }
+
+    .location-point p {
+        font-size: 27px;
+    }
+
+    .view-map-btn {
+        margin-top: 55px;
+    }
+
+}
+
+/*=========================================
+DESKTOP
+=========================================*/
+
+@media (min-width:1200px) {
+
+    .celebration-section {
+        padding: 120px 60px;
+    }
+
+    .celebration-container {
+        max-width: 1300px;
+    }
+
+    .celebration-title {
+        font-size: 52px;
+        margin-bottom: 75px;
+    }
+
+    .celebration-map {
+        height: 700px;
+    }
+
+    .venue-img {
+        width: 320px;
+    }
+
+    .venue-left {
+        left: 12%;
+        top: 80px;
+        transform: none;
+    }
+
+    .venue-right {
+        right: 12%;
+        top: 80px;
+        transform: rotate(9deg);
+    }
+
+    .route-line {
+        max-width: 600px;
+        bottom: 180px;
+        left: 50%;
+    }
+
+    .location-point {
+        right: 16%;
+        bottom: 80px;
+    }
+
+    .location-point img {
+        width: 42px;
+    }
+
+    .location-point p {
+        font-size: 30px;
+    }
+
+    .view-map-btn {
+        width: 190px;
+        height: 60px;
+        font-size: 16px;
+        margin-top: 60px;
+    }
+
+}
+
+/*=========================================
+HOW TO REACH - MOBILE FIRST
+=========================================*/
+
+.reach-section {
+    position: relative;
+    overflow: hidden;
+    padding: 0 18px 70px;
+    background: #F4E6D3;
+}
+
+/*==============================
+CONTAINER
+==============================*/
+
+.reach-container {
+    position: relative;
+    background: #3B5226;
+    border-radius: 0 0 12px 12px;
+    overflow: hidden;
+    padding: 70px 22px 45px;
+}
+
+/* Curved Top */
+
+.reach-container::before {
+    content: "";
+    position: absolute;
+    top: -52px;
+    left: 0;
+    width: 100%;
+    height: 90px;
+    background: #3B5226;
+    border-bottom-left-radius: 50% 100%;
+    border-bottom-right-radius: 50% 100%;
+}
+
+/*==============================
+TEXTURE
+==============================*/
+
+.reach-texture {
+    position: absolute;
+    inset: 0;
+    background: url("images/bg-texture.png") center/cover no-repeat;
+    opacity: .12;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.reach-container>* {
+    position: relative;
+    z-index: 3;
+}
+
+/*==============================
+HEADING
+==============================*/
+
+.reach-heading {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.heading-line {
+    width: 120px;
+    display: block;
+    margin: 0 auto;
+}
+
+.reach-heading h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 20px;
+    letter-spacing: .04em;
+    color: #EFD39B;
+    margin: 10px 0;
+}
+
+/*==============================
+ITEM
+==============================*/
+
+.reach-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 38px;
+}
+
+/*==============================
+ICON
+==============================*/
+
+.reach-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #263417;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.reach-icon img {
+    width: 22px;
+    display: block;
+}
+
+/*==============================
+CONTENT
+==============================*/
+
+.reach-content {
+    flex: 1;
+}
+
+.reach-content h3 {
+    font-family: 'Lovers Quarrel', cursive;
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: .03em;
+    margin: 0 0 8px;
+
+    background: linear-gradient(180deg, #E5DF6B, #F4F4F4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.reach-content p {
+    margin: 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    line-height: 1.55;
+    color: #F3E1AB;
+    font-weight: 500;
+}
+
+/*==============================
+QR
+==============================*/
+
+.reach-qr {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.reach-qr img {
+    width: 115px;
+    display: block;
+    margin: auto;
+}
+
+/*==============================
+FLOWER
+==============================*/
+
+.reach-flower {
+    position: absolute;
+    right: 20px;
+    bottom: 8px;
+    width: 90px;
+    z-index: 5;
+    filter: drop-shadow(0 12px 14px rgba(0, 0, 0, .35));
+}
