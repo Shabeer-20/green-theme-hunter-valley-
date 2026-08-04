@@ -7,8 +7,6 @@
 <link rel="stylesheet" href="style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lovers+Quarrel&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&family=Mali:wght@600&display=swap" rel="stylesheet">
@@ -63,11 +61,15 @@
         </div>
     </div>
 
+
+    
 </section>
 
 <!-- ============================================
      INTRO / "WE'RE GETTING MARRIED"
 ============================================ -->
+
+<div class="page-frame">
 <section class="story-section">
 
     <img src="images/leaf.png" class="leaf leaf-top" alt="">
@@ -95,6 +97,8 @@
 <!-- ============================================
      OUR STORY
 ============================================ -->
+
+
 <section class="our-story">
 
     <img src="images/grape-leaf-2.png" class="grape-left" alt="">
@@ -221,9 +225,6 @@
     </div>
 
 </section>
-<!-- ^^^ this closing tag was missing — it's what was pulling
-     recovery-brunch inside .long-lunch-section's desktop flex
-     layout and squeezing it into a thin clipped sliver -->
 
 <!-- ============================================
      RECOVERY BRUNCH
@@ -272,8 +273,7 @@
 
         </div>
 
-        <!-- Flower Stand — now inside .card so it's positioned
-             relative to the card itself, at every screen width -->
+        <!-- Flower Stand -->
         <img src="images/flower-stand.png" alt="" class="flower-stand">
 
     </div>
@@ -569,7 +569,148 @@
 
 </section>
 
+<section class="staying-section">
+    <div class="staying-container">
 
+        <h2 class="staying-title">Where you're<br>staying</h2>
+        <p class="staying-subtitle">We've saved you a spot</p>
+
+        <!-- Item 1 -->
+        <div class="stay-item left-image">
+            <div class="stay-image rotate-left">
+                <img src="images/staying-img-1.png" alt="Crowne Plaza Hunter Valley">
+            </div>
+
+            <div class="stay-content">
+                <h3>
+                    Crowne Plaza<br>
+                    Hunter Valley
+                </h3>
+            </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="stay-item right-image">
+            <div class="stay-content">
+                <h3>Hermitage Lodge</h3>
+            </div>
+
+            <div class="stay-image rotate-right">
+                <img src="images/staying-img-2.png" alt="Hermitage Lodge">
+            </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="stay-item left-image">
+            <div class="stay-image rotate-left">
+                <img src="images/staying-img-3.png" alt="Spicers Vineyards Estate">
+            </div>
+
+            <div class="stay-content">
+                <h3>
+                    Spicers Vineyards<br>
+                    Estate
+                </h3>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="gift-card">
+
+    <div class="gift-content">
+
+        <img src="images/curve1.png" class="curve-img" alt="">
+
+        <div class="gift-title">
+
+            <img src="images/upper-line.svg" class="divider" alt="">
+
+            <h2>GIFT CARD</h2>
+
+            <img src="images/down-line.svg" class="divider" alt="">
+
+            <h3>The honeymoon fund</h3>
+
+        </div>
+
+        <div class="gift-image">
+            <img src="images/gift-card-curve-1.png" alt="">
+        </div>
+
+        <p class="gift-text">
+            For those who'd prefer something physical, we've put together a small list.
+            It's mostly small things — kitchen, garden, a few books we've been meaning to buy.
+        </p>
+
+
+        <div class="gift-title second">
+
+            <img src="images/divider.svg" class="divider" alt="">
+
+            <h3>The registry</h3>
+
+        </div>
+
+        <img src="images/gift-card-curve-2.png" class="curve-img" alt="">
+
+        <div class="gift-image">
+            <img src="images/registry.jpg" alt="">
+        </div>
+
+        <p class="gift-text">
+            For those who'd prefer something physical, we've put together a small list.
+            It's mostly small things — kitchen, garden, a few books we've been meaning to buy.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ============================================
+     RSVP
+============================================ -->
+<section class="rsvp-section">
+
+    <div class="rsvp-card">
+
+        <h2 class="rsvp-title">RSVP</h2>
+
+        <h3 class="rsvp-subtitle">Will you join us?</h3>
+
+        <p class="rsvp-tagline">We'd love to celebrate with you.</p>
+
+        <form class="rsvp-form" onsubmit="return false;">
+
+            <div class="rsvp-field">
+                <input type="text" name="full_name" placeholder="Full name" required>
+            </div>
+
+            <div class="rsvp-field rsvp-select">
+                <select name="attending" required>
+                    <option value="" disabled selected>Will you be attending?</option>
+                    <option value="accepts">Joyfully Accepts</option>
+                    <option value="declines">Regretfully Declines</option>
+                </select>
+            </div>
+
+            <div class="rsvp-field">
+                <input type="text" name="dietary" placeholder="Dietary Requirements">
+            </div>
+
+            <div class="rsvp-field">
+                <input type="text" name="song" placeholder="Song Request">
+            </div>
+
+            <button type="submit" class="rsvp-btn">Let Us Know</button>
+
+        </form>
+
+    </div>
+
+</section>
+</div>
 
 </body>
 </html>
